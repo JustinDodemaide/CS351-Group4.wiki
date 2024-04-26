@@ -1,1 +1,3 @@
-video showing the shopping cart demo where the user goes to different product pages, adds them to a cart and at different times during shopping views the cart which shows a listing of all of the current items in the cart (view cart)
+
+https://github.com/JustinDodemaide/CS351-Group4/assets/103222511/7d047335-734d-402d-809d-dd557ab860a5
+
