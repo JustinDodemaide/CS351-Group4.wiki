@@ -1,1 +1,1 @@
-Attempting to navigate to the checkout page results in an error.
+Attempting to navigate to the checkout page results in an error. Refer to Checkout.js and Checkout.html to see how it should work.
