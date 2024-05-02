@@ -1,0 +1,1 @@
+Attempting to navigate to the checkout page results in an error.
